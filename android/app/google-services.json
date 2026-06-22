@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "434679930819",
+    "project_id": "farm-space-2f832",
+    "storage_bucket": "farm-space-2f832.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434679930819:android:e1b74c05df461b7424a776",
+        "android_client_info": {
+          "package_name": "com.example.farm_space_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0Uhm3uLgdXaeNfuGSS2POqLzJ_JEInv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
